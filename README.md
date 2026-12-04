@@ -12,7 +12,7 @@
 
 ## 👋 About me
 
-- 🎓 **Licenciatura in Computer Engineering** at Instituto Tecnológico de Costa Rica (TEC), 86% of the program completed, graduating in 2028.
+- 🎓 **Licenciatura in Computer Engineering** at Instituto Tecnológico de Costa Rica (TEC), 93% of the program completed, graduating in 2028.
 - 🔧 Most of my projects live close to the hardware: Linux kernel modules, embedded Linux, RTOS firmware and computer architecture.
 - 🧑‍🏫 Supervisor of the LAIMI lab at TEC since 2022 and former tutor of *Introduction to Programming* and *Fundamentals of Computer Systems*.
 - 🎯 Looking for an **internship** or junior role, ideally at a company where I can carry out my final graduation project (TFG) in the second half of 2027.
