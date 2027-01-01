@@ -10,15 +10,31 @@
 
 </div>
 
-## 👋 About me
+## About me
 
-- 🎓 **Major Degree in Computer Engineering** at Instituto Tecnológico de Costa Rica (TEC), 93% of the program completed, graduating in 2028.
-- 🔧 Most of my projects live close to the hardware: Linux kernel modules, embedded Linux, RTOS firmware and computer architecture.
-- 🧑‍🏫 Supervisor of the LAIMI lab at TEC since 2022 and former tutor of *Introduction to Programming* and *Fundamentals of Computer Systems*.
-- 🎯 Looking for an **internship** or junior role, ideally at a company where I can carry out my final graduation project (TFG) in the second half of 2027.
-- 🌎 Spanish (native) · English (B2)
+- I am studying a **Major Degree in Computer Engineering** (5-year program) at Instituto Tecnológico de Costa Rica (TEC). I have completed 93% of the program and I expect to graduate in 2028.
+- Most of my projects are close to the hardware: Linux kernel modules, embedded Linux, RTOS firmware and computer architecture.
+- I have worked at the LAIMI lab at TEC since 2022, first as an operator and since 2025 as Supervisor. I was also a tutor of *Introduction to Programming* and *Fundamentals of Computer Systems*.
+- I am looking for an **internship** or a junior role, ideally at a company where I can also do my final graduation project (TFG) in the second half of 2027.
+- I speak Spanish (native) and English (B2).
 
-## 🛠️ Languages & tools
+## Education
+
+| Degree | Institution | Date |
+|---|---|---|
+| Major Degree in Computer Engineering (5-year program) | Instituto Tecnológico de Costa Rica (TEC) | 2022 - Present, expected graduation in 2028 |
+| High School Degree | Sonny Bilingual Educational Center | December 2021 |
+
+## Certificates
+
+| Certificate | Issuer | Date | Topics |
+|---|---|---|---|
+| [Problem Solving (Intermediate)](https://www.hackerrank.com/certificates/6401586b2464) | HackerRank | January 2027 | Data structures and algorithms |
+| [Python (Basic)](https://www.hackerrank.com/certificates/6b7a3da39d2d) | HackerRank | January 2027 | Data types, control flow, collections, modules and classes |
+| [Java (Basic)](https://www.hackerrank.com/certificates/e6126b555f83) | HackerRank | December 2026 | Classes, data structures, inheritance and exception handling |
+| [Software Engineer Intern](https://www.hackerrank.com/certificates/684f9c79d4e1) | HackerRank | November 2026 | Problem solving and SQL |
+
+## Languages & tools
 
 <div align="center">
 
@@ -34,7 +50,7 @@
 
 Also: RISC-V assembly · SystemC/TLM · CUDA · AVX2 · OpenMPI · FreeRTOS · Yocto · QEMU · GDB · perf · SQL
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -45,7 +61,7 @@ Also: RISC-V assembly · SystemC/TLM · CUDA · AVX2 · OpenMPI · FreeRTOS · Y
 | [**Cache-coherence simulator**](https://github.com/ChrisRC7/Proyecto-Grupal-1-Arquitectura-de-computadores-II) | Multi-core L1 cache model comparing the MSI and Firefly protocols, with trace generation and VCD waveforms | C++17 · SystemC/TLM |
 | [**Custom RISC processor**](https://github.com/ChrisRC7/ArquiComp-Proyecto1) | 64-bit RISC-style ISA designed from scratch, with a software model of the processor | Python |
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -58,7 +74,7 @@ Also: RISC-V assembly · SystemC/TLM · CUDA · AVX2 · OpenMPI · FreeRTOS · Y
 
 </div>
 
-## 🐍 Contributions
+## Contributions
 
 <div align="center">
 
